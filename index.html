@@ -1,0 +1,1952 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Medve.Diva — Питание и тренировки</title>
+<style>
+  :root {
+    --bg: #fafafa;
+    --card-bg: #ffffff;
+    --accent: #e8746a;
+    --text: #1f1f1f;
+    --muted: #767676;
+    --border: #e7e3df;
+    --sidebar-w: 280px;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+  }
+  header.top {
+    position: sticky; top: 0; z-index: 50;
+    background: #fff; border-bottom: 1px solid var(--border);
+    padding: 14px 24px; display: flex; align-items: center; justify-content: space-between;
+  }
+  header.top .brand { font-weight: 700; font-size: 20px; letter-spacing: 0.5px; color: var(--accent); }
+  header.top .sub { color: var(--muted); font-size: 13px; }
+  .layout { display: flex; min-height: 100vh; }
+  nav.sidebar {
+    width: var(--sidebar-w); flex-shrink: 0;
+    background: #fff; border-right: 1px solid var(--border);
+    padding: 20px 14px; position: sticky; top: 57px; align-self: flex-start;
+    height: calc(100vh - 57px); overflow-y: auto;
+  }
+  nav.sidebar .nav-link {
+    display: block; padding: 9px 12px; margin-bottom: 2px; border-radius: 8px;
+    color: var(--text); text-decoration: none; font-size: 14px; line-height: 1.3;
+  }
+  nav.sidebar .nav-link:hover { background: #f4ece9; color: var(--accent); }
+  main.content { flex: 1; padding: 28px 32px; max-width: 1400px; }
+  section { margin-bottom: 56px; padding-top: 8px; }
+  section h2 {
+    font-size: 26px; margin: 0 0 4px 0; border-bottom: 3px solid var(--accent);
+    display: inline-block; padding-bottom: 6px;
+  }
+  section h3 { font-size: 17px; color: var(--muted); margin: 28px 0 12px; text-transform: uppercase; letter-spacing: 0.5px; }
+  .section-sub { color: var(--muted); margin: 6px 0 18px; font-size: 14px; }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 18px;
+  }
+  .card {
+    background: var(--card-bg); border: 1px solid var(--border); border-radius: 12px;
+    overflow: hidden; transition: box-shadow 0.15s ease;
+  }
+  .card:hover { box-shadow: 0 4px 18px rgba(0,0,0,0.08); }
+  .video-wrap { position: relative; width: 100%; padding-top: 56.25%; background: #000; }
+  .video-wrap iframe {
+    position: absolute; top:0; left:0; width:100%; height:100%; border:0;
+  }
+  .card-body { padding: 12px 14px; }
+  .card-title { font-size: 14px; font-weight: 600; line-height: 1.35; }
+  .card-meta { font-size: 12px; color: var(--muted); margin-top: 4px; }
+  .text-block { background: #fff; border: 1px solid var(--border); border-radius: 12px; padding: 20px 24px; font-size: 14px; line-height: 1.6; white-space: normal; }
+  .text-block a { color: var(--accent); }
+  footer.bottom { text-align: center; color: var(--muted); font-size: 12px; padding: 30px; }
+  @media (max-width: 900px) {
+    .layout { flex-direction: column; }
+    nav.sidebar { width: 100%; height: auto; position: static; border-right: none; border-bottom: 1px solid var(--border); }
+    main.content { padding: 20px; }
+  }
+</style>
+</head>
+<body>
+<header class="top">
+  <div>
+    <div class="brand">MEDVE.DIVA</div>
+    <div class="sub">Питание и тренировки — личная видеотека</div>
+  </div>
+</header>
+<div class="layout">
+  <nav class="sidebar">
+    <a href="#course" class="nav-link">Основной курс: Питание и тренировки</a>
+<a href="#mc-утренние-зарядки-и-разминки" class="nav-link">Утренние зарядки и разминки</a>
+<a href="#mc-комплексы-самопомощи" class="nav-link">Комплексы самопомощи</a>
+<a href="#mc-стопы-и-колени" class="nav-link">Стопы и колени</a>
+<a href="#mc-про-лицо" class="nav-link">Про лицо</a>
+<a href="#mc-тазовое-дно-и-женское-здоровье--плоский-" class="nav-link">Тазовое дно и женское здоровье (Плоский живот, уровень 1)</a>
+<a href="#mc-плоский-живот--уровень-2-" class="nav-link">Плоский живот (уровень 2)</a>
+<a href="#mc-ещё-больше-тренировок-для-плоского-живот" class="nav-link">Ещё больше тренировок для плоского живота</a>
+<a href="#mc-здоровая-спина-и-осанка" class="nav-link">Здоровая спина и осанка</a>
+<a href="#mc-ноги-и-ягодицы" class="nav-link">Ноги и ягодицы</a>
+<a href="#mc-дыхание" class="nav-link">Дыхание</a>
+<a href="#mc-антихолка--шея--плечи" class="nav-link">Антихолка, шея, плечи</a>
+<a href="#mc-здоровая-гибкость-без-травм-и-легкость-в" class="nav-link">Здоровая гибкость без травм и легкость в теле</a>
+<a href="#mfr" class="nav-link">МФР</a>
+<a href="#instructions" class="nav-link">Обязательно к просмотру</a>
+<a href="#inventory" class="nav-link">Оборудование и инвентарь</a>
+  </nav>
+  <main class="content">
+    <section id="course"><h2>Основной курс: Питание и тренировки</h2><p class="section-sub">4 недели тренировок по дням</p>
+<h3>Неделя 1</h3><div class="grid">
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/d324f7dc-5cb4-4a24-b72d-dfb4fc005327" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Разминка перед силовой пн 1 неделя</div>
+    <div class="card-meta">Пн, 16 ноя</div>
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/015bc944-0772-40df-838f-e574ee1476de" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Силовая тренировка пн 1 неделя</div>
+    <div class="card-meta">Пн, 16 ноя</div>
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/58551766-dbdb-49e4-99f3-fb9de8a1cd56" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Тренировка глубоких мышц живота (Коррекция)</div>
+    <div class="card-meta">Вт, 17 ноя</div>
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/72ab0e75-1e40-4288-a13b-90020a1b3a52" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Разминка перед силовой ср 1 неделя</div>
+    <div class="card-meta">Ср, 18 ноя</div>
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/133b480b-1ee1-46ab-84f5-6e5029703798" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Силовая тренировка ср 1 неделя</div>
+    <div class="card-meta">Ср, 18 ноя</div>
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/42f0bccd-ba3e-4113-a3ac-03397d5c2c69" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Пресс и кор (Коррекция)</div>
+    <div class="card-meta">Чт, 19 ноя</div>
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/2eed84e8-9722-481d-8778-b151d973d80f" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Разминка перед силовой пт 1 неделя</div>
+    <div class="card-meta">Пт, 20 ноя</div>
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/0d712471-b9a3-48c3-86f8-c6b0d1371e66" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Силовая тренировка пт 1 неделя</div>
+    <div class="card-meta">Пт, 20 ноя</div>
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/b9eWzSnpXLx1U45fQsCAdE" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Стопы по методу Франклина</div>
+    <div class="card-meta">Сб, 21 ноя</div>
+  </div>
+</div>
+</div>
+<h3>Неделя 2</h3><div class="grid">
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/83674408-b83a-44b1-9414-aa5e00311d8c" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Разминка перед силовой пн 2 неделя</div>
+    <div class="card-meta">Пн, 23 ноя</div>
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/919a16d2-3ba8-4df6-b1d3-f8e371a3303c" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Силовая тренировка пн 2 неделя</div>
+    <div class="card-meta">Пн, 23 ноя</div>
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/0520f68f-8c4e-4558-8ed5-7443cda36205" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Тренировка косых и поперечной мышцы живота</div>
+    <div class="card-meta">Вт, 24 ноя</div>
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/a0da6aa7-9ca4-47c6-b78f-8441bd12aa50" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Разминка перед силовой ср 2 неделя</div>
+    <div class="card-meta">Ср, 25 ноя</div>
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/8f645a6a-3ada-49b3-a746-0dbaa890bc14" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Силовая тренировка ср 2 неделя</div>
+    <div class="card-meta">Ср, 25 ноя</div>
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/e16fb6a4-91bd-4483-9c78-07fcff1f8de3" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Тренировка прямой мышцы живота</div>
+    <div class="card-meta">Чт, 26 ноя</div>
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/86e3b551-6e3a-4709-a47f-c3e84e2dad0e" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Разминка перед силовой пт 2 неделя</div>
+    <div class="card-meta">Пт, 27 ноя</div>
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/b737b743-46a0-427a-85ad-1f36e41d8678" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Силовая тренировка пт 2 неделя</div>
+    <div class="card-meta">Пт, 27 ноя</div>
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/eogKfYHKUkjRwX4gavrZTG" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Колени по методу Франклина</div>
+    <div class="card-meta">Сб, 28 ноя</div>
+  </div>
+</div>
+</div>
+<h3>Неделя 3</h3><div class="grid">
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/fd56a5b1-36fe-46df-a315-fd9eaa5a9d95" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Разминка перед силовой пн 3 неделя</div>
+    <div class="card-meta">Пн, 30 ноя</div>
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/09f27137-1a41-46cb-91d9-13a33bd52973" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Силовая тренировка пн 3 неделя</div>
+    <div class="card-meta">Пн, 30 ноя</div>
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/bc51b4d4-0a14-4357-b839-43b8abb76144" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Дыхание для плоского живота</div>
+    <div class="card-meta">Вт, 1 дек</div>
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/40da88b3-757c-4e7c-b2c8-c75279cbf583" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Разминка перед силовой ср 3 неделя</div>
+    <div class="card-meta">Ср, 2 дек</div>
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/743491ed-dd6f-4a1e-9562-b596cd1823e3" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Силовая тренировка ср 3 неделя</div>
+    <div class="card-meta">Ср, 2 дек</div>
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/3fe6527e-5929-4388-abc4-d84957692010" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Тренировка для тазовой диафрагмы</div>
+    <div class="card-meta">Чт, 3 дек</div>
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/5105d0fb-384d-44ad-a76a-11b384ed8c63" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Разминка перед силовой пт 3 неделя</div>
+    <div class="card-meta">Пт, 4 дек</div>
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/35e7956b-7fbc-4f47-8791-84539544edcf" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Силовая тренировка пт 3 неделя</div>
+    <div class="card-meta">Пт, 4 дек</div>
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/q8gT9oBxEuceZXdc3KQ3dA" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Движение внутренних органов</div>
+    <div class="card-meta">Сб, 5 дек</div>
+  </div>
+</div>
+</div>
+<h3>Неделя 4</h3><div class="grid">
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/2f503c8a-df31-462c-9c7b-49df79ee491e" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Разминка перед силовой пн 4 неделя</div>
+    <div class="card-meta">Пн, 7 дек</div>
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/040f8915-09c4-4e39-b5a2-9d3f9e21a5c5" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Силовая тренировка пн 4 неделя</div>
+    <div class="card-meta">Пн, 7 дек</div>
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/9c6dc609-e0f0-4629-af1b-11e566b90aa1" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Дыхание и пресс</div>
+    <div class="card-meta">Вт, 8 дек</div>
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/c944232b-4bc9-45fc-b9b8-9487608d6901" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Разминка перед силовой ср 4 неделя</div>
+    <div class="card-meta">Ср, 9 дек</div>
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/7c3fd904-39e8-430f-b43c-c658c7f08e18" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Силовая тренировка ср 4 неделя</div>
+    <div class="card-meta">Ср, 9 дек</div>
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/20836ad8-85dc-483e-9c88-0a9f5929d098" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Тренировка для улучшения сгибания в пояснице</div>
+    <div class="card-meta">Чт, 10 дек</div>
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/01fcdba6-a33d-4f9c-a5a0-07db6fc25864" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Разминка перед силовой пт 4 неделя</div>
+    <div class="card-meta">Пт, 11 дек</div>
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/24545677-9a61-4df9-8d92-404a242ff11e" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Силовая тренировка пт 4 неделя</div>
+    <div class="card-meta">Пт, 11 дек</div>
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/mqtoB6UrhKdd7iJofV8dcy" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Зарядка по методу Франклина</div>
+    <div class="card-meta">Сб, 12 дек</div>
+  </div>
+</div>
+</div>
+</section>
+<section id="mc-утренние-зарядки-и-разминки"><h2>Утренние зарядки и разминки</h2>
+<div class="grid">
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/bd92beac-9a2f-41b4-89d4-f469c1b149df" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Зарядка для бодрого пробуждения и легкости в спине</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/c5972136-4bbf-423c-881a-b76668489538" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Бодрящая зарядка с лимфодренажным эфектом</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/0528aa20-ed94-4247-87fa-03340f23b252" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Зарядка с лимфодренаж верхней части тела</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/6673d565-9b70-4600-8eb8-e8710ad55894" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Зарядка запуск лимфотока и работы жкт</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/91P8NibvTLszsakfKrPcV3" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Стоя от скованности в теле без оборудования</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/5ZMoWKGEkhYXNUkwaQSwdb" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Зарядка с акцентом на лёгкость в спине</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/pJGE18zk25sUg28w9TajrA" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Быстрое пробуждение и легкость в спине</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/8bMsEDbRmKoGk7Rf8U4eCm" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Для запуска пищеварения</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/vMmCtQCBXLiGeAWuDA64p1" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Для осанки и бедер</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/dJf5PLT3TvaGH4rWu5RK4W" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Для улучшения гибкости позвоночника и таза</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/gdWyYbAjsSdYJ1gESxnEg6" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Тренировка с похмелья не вставая с кровати</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/m4YrReMYk6E7zu6LgsxE9D" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Праздничная от отеков</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/u1uQhvag4nJx3q8bpDL4an" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Зарядка c акцентом на пресс и бока</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/i9niamfbsL5k1kWvMUZJ6u" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Комплексная разминка на все тело</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/3yaARNqqMSj1qLhTWxyB4F" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Зарядка пока варится каша</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/k5Vs8fHUudrg7YGnjQ5xET" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Легкость в спине</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/gt8xdcXFmnuKafz4BBB6qH" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Зарядка с акцентом на живот</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/gRrAnEzJPaHAbMvrs4KL8p" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Зарядка стоя</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/hTDkBziaLoCkzkDspkrdxK" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Утренняя зарядка 5</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/w3NnvzVtoRT7w5YZ1yd8DR" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Зарядка не вставая с кровати</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/9xowacK7HrUFvRpdzD3LTG" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Интенсивная зарядка</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/c9pnhyNZGiexMYeWvUqkpq" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Утренняя зарядка 1</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/vhtiks66ViSuaYFHhn3FDs" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Короткий комплекс для улучшения работы жкт</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/4XbjLjzWTUEWqmfTszM4dw" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Утренняя зарядка 2</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/bpeYeZ45HxtoX3CHMYBRXJ" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Утренняя зарядка 3</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/vKqnaYFFbEQXNbBp7HQQT9" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Утренняя зарядка 4</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/aqshGKVKbpC38FUVQGDW6a" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Взрывная разминка</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/vd1PndaeFkaPENSnQGb2VR" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Моя любимая зарядка</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/sLBM1QzjqcT7j6nGejtUH8" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Утренняя зарядка для спины</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/cV3qzgSbbptfXRgPXjmq24" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Быстрое пробуждение</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/ow2w5YrwLD5QhWeMWdnz8i" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Разминка в дороге</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/jh4sYV8RxLYV5RAF6RDrTf" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Разминка на офисном стуле</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/mL9aEoDnwLLXu8eZtwFHmY" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Тренировка для лыжников и сноубордистов</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/v5Sfhbh5z1W65Am2DrawKV" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Зарядка с акцентом на поясницу</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/6mdhwSmLpbuTLKNZbZ25B1" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Новая шея за 16 минут</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/6NqDESJNH1wJsBqVDkT5tM" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Для бодрости во всем теле</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/kgDd9bggEL71WnfwFpPmYs" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Легкая спина</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/sFAKyWE6ZTqzvkgQPvmsEN" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Быстрая зарядка стоя</div>
+    
+  </div>
+</div>
+</div>
+</section>
+<section id="mc-комплексы-самопомощи"><h2>Комплексы самопомощи</h2>
+<div class="grid">
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/470b1954-5484-4865-9cbc-1b818fff75cb" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Расслабление шеи через движение лопаток</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/f518ac2a-74ca-4b20-bcf2-7996598575ef" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Декомпрессия нижнего отдела поясницы</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/0d89f510-9d40-4f4a-8cbb-0ed39f4413c3" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">При межреберной невралгии</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/e1fd67f5-f37c-4ec4-b004-bc8aca5cbc5a" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Комплекс для лучезапястного сустава</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/3PJbPFPasxRGd8XwQRbht7" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">При болях в крестце</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/6oGthESMGn8tgPyES7AoFh" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Экстренное расслабление поясницы</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/opWL4tViP8tMcNzMuLnT9L" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Боль в спине по утрам</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/d782kukRritCUMBBzuEies" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Комплекс от вздутия живота</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/4P5G46HqCiiaWASC4WSEHt" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Экстренное расслабление шеи</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/9oiSST5DFR7nj9keuFJSnz" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">SOS тренировка с мячами после дороги/сидячей работы</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/nHcmVawANcHUDjZ4u4aNSh" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Разминка для бьюти мастеров</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/dPd3ERDqioF9PjfzoCXREz" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Комплекс от болей в крестце при кд</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/t6wFggd7UCWAepVvDyrxPw" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Комплекс от болей в запястьях</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/eMxfaXTUcANA5kPjzRDyph" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">От боли между лопатками</div>
+    
+  </div>
+</div>
+</div>
+</section>
+<section id="mc-стопы-и-колени"><h2>Стопы и колени</h2>
+<h3>5 основных тренировок</h3><div class="grid">
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/0LUDcQSN3o7KHz14x29Quo" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Релиз тканей вокруг колена и работа с мышцами стабилизаторами</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/n1ZojqRmAW9oS3UtEZbjtd" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Релиз и стабилизация стоп</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/soohMn9uDQJBByjTJCtnhR" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Стабилизация колена в движении</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/8LoTTiovLr7MDr5d7jvtFk" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Стабилизация стопы и коленного сустава</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/eU7JhaVsrJ5qc6THAEN3dz" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Силовая мобилизация коленных суставов</div>
+    
+  </div>
+</div>
+</div>
+<h3>Больше тренировок стопы и колени</h3><div class="grid">
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/34HZjEGyyqXtkCsFXDDwSB" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Лекция: Все что нужно знать о стопах</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/cDiFwmLCJWuCaCB6BRpaS9" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">МФР стоп</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/bXQaSwVw5F34DaAGyJW3Lm" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Тренировка пальцев стоп</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/dNyRKEvTtfgSozGdLDpHB7" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Укрепление свода стопы</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/gcDiB9kqtaWWRJbTsnvSzU" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Легкость голеностопа</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/gd2iex2A5Bk27yHruKNsTZ" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Силовая мобильность голеностопа и коленных суставов</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/2Hq5JRHUjERdYRU1Ld7fT9" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Халюс вальгус косточка на ноге (Тейпирование)</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/6mYX5J8LoS37vKLL1mH3Cp" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Убираем напряжение в стопах (Бонусы)</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/eXr8xEAPaMLyojgPzdAZc1" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Голеностоп и легкость в ногах (Бонусы)</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/qPZkVHMRGr8uiSL3WzyJDj" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Стопы, колени, голеностоп, легкая походка (Бонусы)</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/w4aE2tzTc5JXrEeoXtEMx4" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Колено (Бонусы)</div>
+    
+  </div>
+</div>
+</div>
+</section>
+<section id="mc-про-лицо"><h2>Про лицо</h2>
+<div class="grid">
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/0QjJbweoub7QNKMKXZzePz" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Расслабление челюсти, подтяжка контура лица</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/rSpeAQ4sNLCe37caK7ZpTQ" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Красивая шея+контур лица</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/foMzWXXGL6kPGo7cVkwXos" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Лоб, шлем, шея. Поднимаем веки, разглаживаем лоб</div>
+    
+  </div>
+</div>
+</div>
+</section>
+<section id="mc-тазовое-дно-и-женское-здоровье--плоский-"><h2>Тазовое дно и женское здоровье (Плоский живот, уровень 1)</h2>
+<div class="grid">
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/cmYpi2qm6XS6v6Zf3Lo5vG" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Лекция: Законы плоского живота</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/vRT5A28q44LFJeW7M2za2w" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Релиз мышц тазового дна на стуле</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/aNS2SPaNhiyFbG4Gn6zHtX" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Синхронизация ребер и живота</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/coUKopKyVTeqxfVpd81eE5" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Тазовое дно в динамике</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/aEUZpGzYNjnJN9qAEy2qfo" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Тренировка глубоких мышц пресса</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/5tRC7Ze2goL9n6N63Majfm" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Активация кора и преднапряжение тазового дна в глобальных движениях</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/4bgC1KLaX1DfUufvpjqpyu" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Тейпирование шрамов кесарево, аппендицит и тд</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/tdfhxomLm6qiiRZDgB5gLv" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Тейпирование диастаза</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/rwh2vhBdWRPe8dNfK9jGYM" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Тейпирование диафрагмы</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/r9oGUUQxZELmenLDJP2VAp" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Тейпирование пупочного кольца</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/ae2h6vMwdRQQXfPxSztSSK" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Заклеиваем рот на ночь</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/w7otcb1n7JJsBbBSiCaHCf" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Тейпирование голеностопа</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/vbi8EyWop772poQGsktiEr" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Тейпирование плечевого сустава</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/4ShF9ida64X9jk33tboz7T" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Тейпирование коленного сустава</div>
+    
+  </div>
+</div>
+</div>
+</section>
+<section id="mc-плоский-живот--уровень-2-"><h2>Плоский живот (уровень 2)</h2>
+<div class="grid">
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/j3TbuYRVgGg33GfFACmuBw" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Лекция: Что мешает животу быть плоским</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/bgsSMaFGJJDPKnR923SvuX" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Тренировка 1</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/tqYh6ZbRoZTyQugUVzxgdP" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Тренировка 2</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/abXEN9ZjfcvzSjxUmsiJ6X" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Тренировка 3</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/9A8UeFy1hVaTtoS1ePSabT" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Тренировка 4</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/gdEg6vCnuDz5mmPeUkn9XD" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Тренировка 5</div>
+    
+  </div>
+</div>
+</div>
+</section>
+<section id="mc-ещё-больше-тренировок-для-плоского-живот"><h2>Ещё больше тренировок для плоского живота</h2>
+<div class="grid">
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/d782kukRritCUMBBzuEies" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Комплекс от вздутия живота</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/gg9qD6ash7QGvMWy7DdTCF" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Упругость тазового дна</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/qrjhmtQrnh2svpUQpjaEHo" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Женское здоровье и тазовое дно</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/9CarbERjPYcS1M5v2T2Sqa" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Мобилизация внутренних органов</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/4ds1tDv3pNR2c85m9QuNYw" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Снятие давления внизу живота</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/6wh4XYSwAEpedPrNRg3Fgk" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Тренировка косых мышц и стабилизация кора</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/ftNfpczqrmCtAkoz3HRF38" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Активация тазового дна</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/gDSFmvYCdvyhYWT4SE4siD" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Упругость тазового дна и мобилизация внутренних органов</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/hPbcD4455qP2be6oMsSmDi" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Поперечные мышцы живота</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/tFgq8UMCe9Y1Prf7NPXsWD" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Сильный кор</div>
+    
+  </div>
+</div>
+</div>
+</section>
+<section id="mc-здоровая-спина-и-осанка"><h2>Здоровая спина и осанка</h2>
+<h3>Лекция</h3><div class="grid">
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/shv6R7wdzjj8h4mZMKB7Pd" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Лекция осанка и здоровая спина</div>
+    
+  </div>
+</div>
+</div>
+<h3>6 основных тренировок</h3><div class="grid">
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/kKTx8h8wUTLjqs3u5o2fXK" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Снимаем напряжение с зубчатых мышц и области грудины</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/oPk68SPbwmDaU1u96zsRZb" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Свободная ротация грудной клетки</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/63ZYrPBV87J8HFYsekWAnY" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Улучшение подвижности и стабильности лопаток</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/wo9Ur24aCUFeg17naxhYcj" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Тренируем сгибатели бедра</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/eQmREG9xX26xHtTFXqTcJp" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Мобильность лопаток и подвижность позвоночника</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/7yKWap6MFeygmPLgkyRi3X" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Силовая мобильность плечевого пояса</div>
+    
+  </div>
+</div>
+</div>
+<h3>Больше тренировок для здоровой спины и осанки</h3><div class="grid">
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/rNXLCaSGFWYuEQBq3wetkW" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Грудной отдел и королевская осанка</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/8tC8BZasoPmg7TAv2csdDy" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Лёгкая спина</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/w4E99tRymhWxyRBdBtFRDC" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Тренировка с роллером для осанки</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/0QenXibnAZZfyekzev1Jdo" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">От складок на спине и для красивой осанки</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/puikaZ188bDsNPUbzDd84o" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Складки подмышками</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/0ASxh3CHaQ1Av3P8ziVbPZ" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">От отеков лица и напряжения в шее</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/sGSC5ZvK3p4QTxTzoVtwF2" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Подвижность лопаток</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/eY3vtcYXZkxeYk3cWBzUcq" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Артикуляция позвоночника</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/eWT5FEGBifNY15X9yjfZzS" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Релиз ткани шеи и плечевого пояса</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/cP7gXvHFqT5k7VjuooQmjS" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Артикуляция шеи и грудного отдела</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/jYxduodNt1ydsdWekbzYgr" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Тренировка от груза на плечах</div>
+    
+  </div>
+</div>
+</div>
+</section>
+<section id="mc-ноги-и-ягодицы"><h2>Ноги и ягодицы</h2>
+<h3>Лекция</h3><div class="grid">
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/nt8xiYLD18LZNYo5dWp8Qt" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Бедра и ягодицы</div>
+    
+  </div>
+</div>
+</div>
+<h3>5 основных тренировок</h3><div class="grid">
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/rEdu7rzqs5PXxBkuq9n8SA" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Релиз тканей тазового региона</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/isybUoHe6NS3K7Btb9ypbj" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Мягкая мобилизация тбс</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/osskJYjgLYr97Y2VzgZaSx" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Тренируем z-сед</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/rpDcxBvUNqPzxDHvh32y4b" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Активное высвобождение таза</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/rerbzQR1z9fCrtNtEFY5Xd" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Эластичность задней поверхности бедра</div>
+    
+  </div>
+</div>
+</div>
+<h3>Больше тренировок для ног и ягодиц</h3><div class="grid">
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/01GmfGZAqiiyRQwPW4q9FA" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Антицеллюлит для задней поверхности бедра</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/j5B815NZFEHPe4HnfFbHXY" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Легкий таз и ушки на бедрах</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/iGUe3obrWZN4oy6cnpgKJq" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Свободный таз</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/c6i1kNaUyJEtmTUapE1tYX" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Антиотек бедер</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/axixs7HcSAUnY6LNQhYhSC" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Свободный таз и красивые ягодицы</div>
+    
+  </div>
+</div>
+</div>
+</section>
+<section id="mc-дыхание"><h2>Дыхание</h2>
+<div class="grid">
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/d2chJ1uYCQ2UDJZuRJRC5o" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Дыхание перед сном</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/sz9yhpwrj6tNUYnfiYYfri" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Дыхание для перерыва на работе</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/gvvVDxNVqGrjf1orwm7DGq" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Объемное дыхание брюшной стенки</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/6BYr8PLk8Qv9Bby498f3Zz" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Объемное дыхание и разблокировка грудной клетки</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/g5kSiVk5AFBUCPSxrAK3m4" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Дыхание для плоского живота: работа с ГФЛ и истинным кором</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/2YVYsNCjN6qXaRGNiu4Adj" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Дыхание на 360</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/p6dSWcS9RDG1g733AWKpxd" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Объемное дыхание</div>
+    
+  </div>
+</div>
+</div>
+</section>
+<section id="mc-антихолка--шея--плечи"><h2>Антихолка, шея, плечи</h2>
+<div class="grid">
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/dLox4wP2FdJDjPLTu9GDNW" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Высвобождение шеи и лопаток</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/idsLgwrsB75KFgV1fhCcyd" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">работа с завернутыми внутрь плечами</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/5AkHQ16qVn1Pz8d9PozD3A" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Снятие напряжения с нижней части шеи</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/0xT1wtDmg5Pedbce51AekK" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Объемное дыхание и мобильность лопаток</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/eUWVZqQYB88ufaRhWVpQCx" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Организация корректного движения ребер в дыхании</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/kwUDu2aSU6AMC4XLmMeXQx" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Улучшение скольжения лопатки и движения ротаторной манжеты плеча</div>
+    
+  </div>
+</div>
+</div>
+</section>
+<section id="mc-здоровая-гибкость-без-травм-и-легкость-в"><h2>Здоровая гибкость без травм и легкость в теле</h2>
+<div class="grid">
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/wnzM9rxRX9TE3cvgjrne16" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Мобилизация всего тела</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/b6r7VATpj6CqhNusGvm7gd" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Эластичность задней и передней поверхности бедра</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/mkR9CAtpiHQHed6qXwb4af" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Мобилизация грудного отдела позвоночника</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/wHDe9Vrm64Q3APW8Pzs4m2" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Эластичность внутренней поверхности бедра</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/tBTcnH7gvC2LyLCAxBbMSh" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Комплексная тренировка на все тело</div>
+    
+  </div>
+</div>
+</div>
+</section>
+<section id="mfr"><h2>МФР</h2>
+<div class="grid">
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/6ZaNSYNqWeR6SnZpvaxe3z" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">МФР тела с роллом</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/mTszgFF4buTBU9yoZTqfcN" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">МФР мячиками</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/naduu8UMpsHqZosdLU7UMK" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Отработка шрамов</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/6jsg4kyJh6yiwapqHwcRn2" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">МФР и ГФЛ</div>
+    
+  </div>
+</div>
+</div>
+</section>
+<section id="instructions"><h2>Обязательно к просмотру</h2><p class="section-sub">Обучающие видео по курсу</p>
+<div class="grid">
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/tB7mD5WHw5BtbchusV2Wvt" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Что делать если вы после родов, болезни, совсем новичок</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/sNQJUo9K1stmbBkoqH8frE" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Сколько кг должна быть гантель</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/dYCKZp8ZxygjHmog1nz2Ha" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Как похудеть с помощью курса</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/jn5mhoAqGm3xQPzzKE93k6" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Как набрать мышечную массу, получить упругость</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/wEBNmu2yWJcEu2BQiXYWTB" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Как получить максимум пользы от курса</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/uCdtc7eR2Etc3197MXkUq3" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Отстройка исходного положения</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/8gj8DbREaoqfoMz5MMnUYV" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Что делать, если ваше проблемное место живот. Тест на домик</div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="video-wrap">
+    <iframe src="https://kinescope.io/embed/iybjGEYtGedq8nm6hd8KQd" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media;" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="card-body">
+    <div class="card-title">Оборудование на курс</div>
+    
+  </div>
+</div>
+</div>
+</section>
+<section id="inventory"><h2>Оборудование и инвентарь</h2>
+<div class="text-block"><p>Оборудование для курса (lk.medvediva.ru/invent)</p><p>Конечно, на курсе можно пользоваться заменами - полотенце вместо роллера или пояс от халата вместо ленты.<br>Но если вы хотите купить настоящий инвентарь, вот подборка ссылок:</p><p>ДЛЯ СИЛОВЫХ ТРЕНИРОВОК (Гири или гантели / разборный комплект):<br>- Гантели разборные 10 кг (2x5 кг), FitnessLive: https://www.wildberries.ru/catalog/14260362/detail.aspx?targetUrl=GP&amp;size=42474320<br>- Набор гантелей в кейсе 20 кг хром (2x10 кг), FitnessLive: https://www.wildberries.ru/catalog/13631109/detail.aspx?targetUrl=MS&amp;size=41181482</p><p>МАССАЖНЫЕ МЯЧИ (2 мягких мяча, диаметр 10-12 см):<br>- Мячи для релаксации FRANKLIN METHOD Easy Grip Set: https://fitnessroller.ru/massajnoe-oborudovanie/massajnie-myachi/igolchatie-myachi/myachi-dlya-relaksatsii-franklin-method-easy-grip-set/<br>- Массажный мячик с шипами, 1 шт.: https://www.wildberries.ru/catalog/164904301/detail.aspx<br>- Массажные мячи для МФР FRANKLIN METHOD, 10 см, 2 шт.: https://www.wildberries.ru/catalog/114201663/detail.aspx?targetUrl=MS&amp;size=205259798</p><p>РОЛЛЕР (мягкий роллер, диаметр ~13-15 см, длина от 30 см):<br>- Ролик массажный для фитнеса и йоги, МФР валик, 60 см: https://www.wildberries.ru/catalog/59627557/detail.aspx?targetUrl=MS<br>- Массажный цилиндр GRID 1.0 лайм: https://www.wildberries.ru/catalog/8892416/detail.aspx</p><p>ЛЕНТА ДЛЯ ПИЛАТЕСА (длина 150-200 см, натяжение легкое или среднее):<br>- Эспандер ленточный резинка для фитнеса: https://www.wildberries.ru/catalog/211047696/detail.aspx?targetUrl=GP&amp;size=337531865<br>- Резинка для фитнеса / эспандер ленточный: https://www.wildberries.ru/catalog/117909632/detail.aspx?targetUrl=SG<br>- Эспандер ленточный резиновый для фитнеса: https://www.wildberries.ru/catalog/138654597/detail.aspx?targetUrl=EX<br>- Эспандер ленточный эластичная лента: https://www.wildberries.ru/catalog/157889486/detail.aspx?targetUrl=SG</p><p>ПИЛАТЕС-БОЛ (диаметр 25 см):<br>- Мяч для пилатеса спортивный: https://www.wildberries.ru/catalog/169788310/detail.aspx?targetUrl=MS<br>- Мяч для пилатеса фитбол гимнастический, 25 см: https://www.wildberries.ru/catalog/47364818/detail.aspx?targetUrl=SG<br></p></div>
+</section>
+  </main>
+</div>
+<footer class="bottom">Личная подборка видео курса Medve.Diva. Для собственного использования.</footer>
+</body>
+</html>
